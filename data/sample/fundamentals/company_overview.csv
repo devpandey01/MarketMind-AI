@@ -1,0 +1,4 @@
+symbol,company_name,sector,market_cap,pe_ratio,pb_ratio,eps,currency,data_type
+TCS,Tata Consultancy Services,Information Technology,1000000,25.5,12.2,120,INR,ILLUSTRATIVE
+RELIANCE,Reliance Industries,Energy and Retail,1500000,28.3,2.4,95,INR,ILLUSTRATIVE
+AAPL,Apple Inc.,Technology,3000000,32.1,45.6,6.5,USD,ILLUSTRATIVE

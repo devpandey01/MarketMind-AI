@@ -1,0 +1,46 @@
+cat > .gitignore <<'EOF'
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data and databases
+data/*.db
+data/*.db-*
+data/cache/
+
+# System
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+EOF
+
+cat >> .gitignore <<'EOF'
+
+# Backup archives and temporary account patch
+*.zip
+MarketMind_AI_Patch_01_Accounts/
+APPLY_MARKETMIND_PATCH_01.md
+EOF
+# Backup archives and temporary account patch
+*.zip
+MarketMind_AI_Patch_01_Accounts/
+APPLY_MARKETMIND_PATCH_01.md
+
+# Local backups and API inspection data
+backup/
+data/api_inspection/
